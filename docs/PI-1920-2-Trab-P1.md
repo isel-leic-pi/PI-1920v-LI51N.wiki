@@ -44,7 +44,7 @@ Desenvolver uma aplicação Web que disponibiliza uma Web API que segue os princ
   * Obter os detalhes de um grupo, com o seu nome, descrição e nomes das séries que o constituem.
   * Adicionar um série a um grupo
   * Remover uma série de um grupo
-  * Obter as séries de um grupo que têm uma votação média entre dois valores (mínimo e máximo) entre 0 e 10, sendo estes valores parametrizáveis no pedido. As séries vêm ordenadas por ordem crescente do tempo de duração máxima das séries.
+  * Obter as séries de um grupo que têm uma votação média entre dois valores (mínimo e máximo) entre 0 e 10, sendo estes valores parametrizáveis no pedido. As séries vêm ordenadas por decrescente da sua votação média.
  
 # Requisitos Não Funcionais
  
