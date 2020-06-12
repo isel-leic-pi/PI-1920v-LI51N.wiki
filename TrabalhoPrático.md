@@ -20,3 +20,11 @@
 
 - **Data limite de entrega da 3ª parte:** 22/06/2020-23h59
 - **Forma de entrega**: Criação de Tag <u>**Parte3**</u> no repositório do grupo.
+
+---
+
+### [Trabalhos individuais](PI-1920-2-TrabsIndivid)
+
+- **Data limite de entrega os trabalhos individuais:** 30/06/2020-23h59
+- **Forma de entrega**: Criação de Tag <u>**NNNN**</u> no repositório do grupo, onde NNNN é o número de aluno.
+  
