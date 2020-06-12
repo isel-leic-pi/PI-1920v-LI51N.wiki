@@ -18,5 +18,5 @@
 
 ### [Parte 3](PI-1920-2-Trab-P2&3#parte-3)
 
-- **Data limite de entrega da 3ª parte:** 15/06/2020-23h59
+- **Data limite de entrega da 3ª parte:** 22/06/2020-23h59
 - **Forma de entrega**: Criação de Tag <u>**Parte3**</u> no repositório do grupo.
