@@ -5,13 +5,12 @@ Instituto Superior de Engenharia de Lisboa
 
 Programação na Internet
 
-Semestre de Verão de 2019/2020 – **Trabalhos individuais**
+Semestre de Verão de 2019/2020 – **Trabalhos individuais** para a Época Normal de exames
 </div>
 
 ---
 
 * **Data limite de entrega:** 30/06/2020-23h59
-
 
 ---
 

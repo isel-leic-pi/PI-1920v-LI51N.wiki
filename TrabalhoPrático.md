@@ -23,8 +23,14 @@
 
 ---
 
-### [Trabalhos individuais](PI-1920-2-TrabsIndivid)
+### [Trabalhos individuais](PI-1920-2-TrabsIndividEN) - Época Normal
 
 - **Data limite de entrega os trabalhos individuais:** 30/06/2020-23h59
 - **Forma de entrega**: Criação de Tag <u>**NNNN**</u> no repositório do grupo, onde NNNN é o número de aluno.
-  
+
+### [Trabalhos individuais](PI-1920-2-TrabsIndividER) - Época Recurso
+
+- **Data limite de entrega os trabalhos individuais:** 02/09/2020-23h59
+- **Forma de entrega**: Criação de Tag <u>**ERNNNN**</u> no repositório do grupo, onde NNNN é o número de aluno.
+
+
